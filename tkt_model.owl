@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rdf:RDF xmlns="http://example.org/tkt#" xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <owl:Ontology rdf:about="http://example.org/tkt#" />
+  <owl:Class rdf:about="http://example.org/tkt#TkTModel" />
+  <owl:Class rdf:about="http://example.org/tkt#State" />
+  <owl:Class rdf:about="http://example.org/tkt#Transition" />
+  <owl:Class rdf:about="http://example.org/tkt#Operation" />
+  <owl:Class rdf:about="http://example.org/tkt#TimingGuard" />
+  <owl:Class rdf:about="http://example.org/tkt#TAGuard" />
+  <owl:Class rdf:about="http://example.org/tkt#EPTAGuard" />
+  <owl:ObjectProperty rdf:about="http://example.org/tkt#hasTransition" />
+  <owl:ObjectProperty rdf:about="http://example.org/tkt#fromState" />
+  <owl:ObjectProperty rdf:about="http://example.org/tkt#toState" />
+  <owl:ObjectProperty rdf:about="http://example.org/tkt#guardFor" />
+  <owl:DatatypeProperty rdf:about="http://example.org/tkt#symbol" />
+  <owl:DatatypeProperty rdf:about="http://example.org/tkt#operationName" />
+  <owl:DatatypeProperty rdf:about="http://example.org/tkt#minimum" />
+  <owl:DatatypeProperty rdf:about="http://example.org/tkt#maximum" />
+  <owl:DatatypeProperty rdf:about="http://example.org/tkt#sampleCount" />
+  <owl:DatatypeProperty rdf:about="http://example.org/tkt#kValue" />
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#TkTModel">
+    <rdf:type rdf:resource="http://example.org/tkt#TkTModel" />
+    <kValue rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</kValue>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#State_0">
+    <rdf:type rdf:resource="http://example.org/tkt#State" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#State_1">
+    <rdf:type rdf:resource="http://example.org/tkt#State" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#State_2">
+    <rdf:type rdf:resource="http://example.org/tkt#State" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#State_3">
+    <rdf:type rdf:resource="http://example.org/tkt#State" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#State_4">
+    <rdf:type rdf:resource="http://example.org/tkt#State" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#State_5">
+    <rdf:type rdf:resource="http://example.org/tkt#State" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#State_6">
+    <rdf:type rdf:resource="http://example.org/tkt#State" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#Transition_0">
+    <rdf:type rdf:resource="http://example.org/tkt#Transition" />
+    <rdf:fromState rdf:resource="http://example.org/tkt#State_0" />
+    <rdf:toState rdf:resource="http://example.org/tkt#State_1" />
+    <symbol rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B:checkout</symbol>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#Transition_1">
+    <rdf:type rdf:resource="http://example.org/tkt#Transition" />
+    <rdf:fromState rdf:resource="http://example.org/tkt#State_1" />
+    <rdf:toState rdf:resource="http://example.org/tkt#State_2" />
+    <symbol rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B:payment</symbol>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#Transition_2">
+    <rdf:type rdf:resource="http://example.org/tkt#Transition" />
+    <rdf:fromState rdf:resource="http://example.org/tkt#State_2" />
+    <rdf:toState rdf:resource="http://example.org/tkt#State_3" />
+    <symbol rdf:datatype="http://www.w3.org/2001/XMLSchema#string">E:payment</symbol>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#Transition_3">
+    <rdf:type rdf:resource="http://example.org/tkt#Transition" />
+    <rdf:fromState rdf:resource="http://example.org/tkt#State_3" />
+    <rdf:toState rdf:resource="http://example.org/tkt#State_4" />
+    <symbol rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B:email</symbol>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#Transition_4">
+    <rdf:type rdf:resource="http://example.org/tkt#Transition" />
+    <rdf:fromState rdf:resource="http://example.org/tkt#State_4" />
+    <rdf:toState rdf:resource="http://example.org/tkt#State_5" />
+    <symbol rdf:datatype="http://www.w3.org/2001/XMLSchema#string">E:email</symbol>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#Transition_5">
+    <rdf:type rdf:resource="http://example.org/tkt#Transition" />
+    <rdf:fromState rdf:resource="http://example.org/tkt#State_5" />
+    <rdf:toState rdf:resource="http://example.org/tkt#State_6" />
+    <symbol rdf:datatype="http://www.w3.org/2001/XMLSchema#string">E:checkout</symbol>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#Guard_0">
+    <rdf:type rdf:resource="http://example.org/tkt#TAGuard" />
+    <rdf:guardFor rdf:resource="http://example.org/tkt#Operation_checkout" />
+    <minimum rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">12.0</minimum>
+    <maximum rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15.0</maximum>
+    <sampleCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</sampleCount>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#Guard_1">
+    <rdf:type rdf:resource="http://example.org/tkt#TAGuard" />
+    <rdf:guardFor rdf:resource="http://example.org/tkt#Operation_email" />
+    <minimum rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2.0</minimum>
+    <maximum rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3.0</maximum>
+    <sampleCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</sampleCount>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#Guard_2">
+    <rdf:type rdf:resource="http://example.org/tkt#TAGuard" />
+    <rdf:guardFor rdf:resource="http://example.org/tkt#Operation_payment" />
+    <minimum rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.0</minimum>
+    <maximum rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5.0</maximum>
+    <sampleCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</sampleCount>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#Guard_3">
+    <rdf:type rdf:resource="http://example.org/tkt#EPTAGuard" />
+    <rdf:guardFor rdf:resource="http://example.org/tkt#Operation_checkout" />
+    <minimum rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6.0</minimum>
+    <maximum rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7.0</maximum>
+    <sampleCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</sampleCount>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#Guard_4">
+    <rdf:type rdf:resource="http://example.org/tkt#EPTAGuard" />
+    <rdf:guardFor rdf:resource="http://example.org/tkt#Operation_email" />
+    <minimum rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2.0</minimum>
+    <maximum rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3.0</maximum>
+    <sampleCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</sampleCount>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#Guard_5">
+    <rdf:type rdf:resource="http://example.org/tkt#EPTAGuard" />
+    <rdf:guardFor rdf:resource="http://example.org/tkt#Operation_payment" />
+    <minimum rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4.0</minimum>
+    <maximum rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5.0</maximum>
+    <sampleCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</sampleCount>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#Operation_checkout">
+    <rdf:type rdf:resource="http://example.org/tkt#Operation" />
+    <operationName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">checkout</operationName>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#Operation_email">
+    <rdf:type rdf:resource="http://example.org/tkt#Operation" />
+    <operationName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">email</operationName>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="http://example.org/tkt#Operation_payment">
+    <rdf:type rdf:resource="http://example.org/tkt#Operation" />
+    <operationName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">payment</operationName>
+  </owl:NamedIndividual>
+</rdf:RDF>

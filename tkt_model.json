@@ -1,0 +1,123 @@
+{
+  "project": "TkT Educational Demonstrator",
+  "student": {
+    "name": "Ahmed Hossam",
+    "id": "24030339"
+  },
+  "trace_count": 3,
+  "k_tail_model": {
+    "k": 2,
+    "initial_state": 0,
+    "state_count_before_merge": 7,
+    "state_count_after_merge": 7,
+    "transitions": [
+      {
+        "from": 0,
+        "event": "B:checkout",
+        "to": 1
+      },
+      {
+        "from": 1,
+        "event": "B:payment",
+        "to": 2
+      },
+      {
+        "from": 2,
+        "event": "E:payment",
+        "to": 3
+      },
+      {
+        "from": 3,
+        "event": "B:email",
+        "to": 4
+      },
+      {
+        "from": 4,
+        "event": "E:email",
+        "to": 5
+      },
+      {
+        "from": 5,
+        "event": "E:checkout",
+        "to": 6
+      }
+    ]
+  },
+  "TA_timing_guards_inclusive": {
+    "checkout": {
+      "min": 12.0,
+      "max": 15.0,
+      "count": 3
+    },
+    "email": {
+      "min": 2.0,
+      "max": 3.0,
+      "count": 3
+    },
+    "payment": {
+      "min": 4.0,
+      "max": 5.0,
+      "count": 3
+    }
+  },
+  "EPTA_timing_guards_exclusive": {
+    "checkout": {
+      "min": 6.0,
+      "max": 7.0,
+      "count": 3
+    },
+    "email": {
+      "min": 2.0,
+      "max": 3.0,
+      "count": 3
+    },
+    "payment": {
+      "min": 4.0,
+      "max": 5.0,
+      "count": 3
+    }
+  },
+  "note": "Educational approximation inspired by the TkT paper; not the authors' full implementation.",
+  "test_trace_results": {
+    "TA": {
+      "sequence_accepted": true,
+      "failed_event": null,
+      "timing_accepted": false,
+      "timing_issues": [
+        {
+          "operation": "payment",
+          "duration": 9.0,
+          "allowed_min": 4.0,
+          "allowed_max": 5.0
+        },
+        {
+          "operation": "checkout",
+          "duration": 20.0,
+          "allowed_min": 12.0,
+          "allowed_max": 15.0
+        }
+      ],
+      "overall_accepted": false
+    },
+    "EPTA": {
+      "sequence_accepted": true,
+      "failed_event": null,
+      "timing_accepted": false,
+      "timing_issues": [
+        {
+          "operation": "payment",
+          "duration": 9.0,
+          "allowed_min": 4.0,
+          "allowed_max": 5.0
+        },
+        {
+          "operation": "checkout",
+          "duration": 8.0,
+          "allowed_min": 6.0,
+          "allowed_max": 7.0
+        }
+      ],
+      "overall_accepted": false
+    }
+  }
+}

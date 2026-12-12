@@ -1,0 +1,132 @@
+{
+  "traces": [
+    [
+      {
+        "type": "B",
+        "op": "checkout",
+        "time": 10
+      },
+      {
+        "type": "B",
+        "op": "payment",
+        "time": 12
+      },
+      {
+        "type": "E",
+        "op": "payment",
+        "time": 16
+      },
+      {
+        "type": "B",
+        "op": "email",
+        "time": 17
+      },
+      {
+        "type": "E",
+        "op": "email",
+        "time": 19
+      },
+      {
+        "type": "E",
+        "op": "checkout",
+        "time": 22
+      }
+    ],
+    [
+      {
+        "type": "B",
+        "op": "checkout",
+        "time": 30
+      },
+      {
+        "type": "B",
+        "op": "payment",
+        "time": 32
+      },
+      {
+        "type": "E",
+        "op": "payment",
+        "time": 37
+      },
+      {
+        "type": "B",
+        "op": "email",
+        "time": 38
+      },
+      {
+        "type": "E",
+        "op": "email",
+        "time": 41
+      },
+      {
+        "type": "E",
+        "op": "checkout",
+        "time": 45
+      }
+    ],
+    [
+      {
+        "type": "B",
+        "op": "checkout",
+        "time": 50
+      },
+      {
+        "type": "B",
+        "op": "payment",
+        "time": 52
+      },
+      {
+        "type": "E",
+        "op": "payment",
+        "time": 57
+      },
+      {
+        "type": "B",
+        "op": "email",
+        "time": 58
+      },
+      {
+        "type": "E",
+        "op": "email",
+        "time": 60
+      },
+      {
+        "type": "E",
+        "op": "checkout",
+        "time": 64
+      }
+    ]
+  ],
+  "test_trace": [
+    {
+      "type": "B",
+      "op": "checkout",
+      "time": 100
+    },
+    {
+      "type": "B",
+      "op": "payment",
+      "time": 102
+    },
+    {
+      "type": "E",
+      "op": "payment",
+      "time": 111
+    },
+    {
+      "type": "B",
+      "op": "email",
+      "time": 112
+    },
+    {
+      "type": "E",
+      "op": "email",
+      "time": 115
+    },
+    {
+      "type": "E",
+      "op": "checkout",
+      "time": 120
+    }
+  ]
+}

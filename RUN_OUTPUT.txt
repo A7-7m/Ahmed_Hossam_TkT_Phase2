@@ -1,0 +1,12 @@
+TkT Educational Demonstrator
+Student: Ahmed Hossam | ID: 24030339
+Training traces: 3
+States before merge: 7
+States after merge:  7
+TA guards learned:   3
+EPTA guards learned: 3
+TA test accepted: False
+  Timing issues: [{'operation': 'payment', 'duration': 9.0, 'allowed_min': 4.0, 'allowed_max': 5.0}, {'operation': 'checkout', 'duration': 20.0, 'allowed_min': 12.0, 'allowed_max': 15.0}]
+EPTA test accepted: False
+  Timing issues: [{'operation': 'payment', 'duration': 9.0, 'allowed_min': 4.0, 'allowed_max': 5.0}, {'operation': 'checkout', 'duration': 8.0, 'allowed_min': 6.0, 'allowed_max': 7.0}]
+Model saved to: /mnt/data/Ahmed_Hossam_TkT_Phase2/tkt_model.json
